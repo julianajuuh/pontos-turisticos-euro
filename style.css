@@ -1,0 +1,58 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+/* Título principal */
+.hero {
+  text-align: center;
+  margin: 30px;
+}
+
+.hero h1 {
+  color: #222;
+}
+
+/* Área dos cards */
+.destinos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  width: 280px;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+/* Imagem */
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Título do card */
+.card h2 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Texto */
+.card p {
+  font-size: 14px;
+}
+
+/* Seção final */
+.destaque {
+  background-color: white;
+  margin: 40px;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
